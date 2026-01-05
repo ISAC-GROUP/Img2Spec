@@ -1,3 +1,2 @@
 # Img2Spec
-
-## Coming soon!
+Coming soon!
